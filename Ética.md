@@ -1,4 +1,5 @@
 1) Forma Legal y Contrato de Sociedad
+
 Para operar legalmente, optamos por una Sociedad de Responsabilidad Limitada (SRL). Los socios, como propietarios, tomarán decisiones clave y establecerán derechos y deberes en un contrato de sociedad. Las cláusulas incluirían:
 
 - Confidencialidad: Proteger la información sensible.
